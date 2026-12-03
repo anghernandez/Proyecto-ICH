@@ -1,0 +1,11 @@
+threads,test,repetition,value,unit
+1,Triad,1,2.731571,GB/s
+1,Triad,2,2.737182,GB/s
+1,Triad,3,2.727946,GB/s
+1,Triad,4,2.722330,GB/s
+1,Triad,5,2.733663,GB/s
+1,Triad,6,2.729644,GB/s
+1,Triad,7,2.676059,GB/s
+1,Triad,8,2.734162,GB/s
+1,Triad,9,2.726313,GB/s
+1,Triad,10,2.739858,GB/s

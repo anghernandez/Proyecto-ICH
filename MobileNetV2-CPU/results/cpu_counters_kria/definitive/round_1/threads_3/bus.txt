@@ -1,0 +1,48 @@
+Events disabled
+Events enabled
+Events disabled
+Cargando pesos de MobileNetV2...
+Primera capa cargada.
+Bloque 1/17 cargado.
+Bloque 2/17 cargado.
+Bloque 3/17 cargado.
+Bloque 4/17 cargado.
+Bloque 5/17 cargado.
+Bloque 6/17 cargado.
+Bloque 7/17 cargado.
+Bloque 8/17 cargado.
+Bloque 9/17 cargado.
+Bloque 10/17 cargado.
+Bloque 11/17 cargado.
+Bloque 12/17 cargado.
+Bloque 13/17 cargado.
+Bloque 14/17 cargado.
+Bloque 15/17 cargado.
+Bloque 16/17 cargado.
+Bloque 17/17 cargado.
+Última capa convolucional cargada.
+Clasificador cargado.
+Pesos de MobileNetV2 cargados correctamente.
+{
+    "threads": 3,
+    "repeats": 120,
+    "rmse": 3.221427277821931e-06,
+    "elapsed_seconds": 151.073785674,
+    "mean_ms": 1258.9482139499999,
+    "throughput_img_s": 0.7943138477971706
+}
+
+ Performance counter stats for 'sudo -H -u ang taskset -c 0,1,2 env OMP_NUM_THREADS=3 OMP_DYNAMIC=FALSE OMP_PROC_BIND=close OMP_PLACES=threads venv/bin/python benchmarks/benchmark_cpu_counters.py --threads 3 --warmup 8 --repeats 120 --control /tmp/tmp.Asn2wfCX3D/control --ack /tmp/tmp.Asn2wfCX3D/ack':
+
+      524450918282      cycles:u                                                    
+      310363986606      instructions:u            #    0.59  insn per cycle         
+        1863430062      bus_access:u                                                
+        1381185464      bus_access_rd:u                                             
+         482244598      bus_access_wr:u                                             
+
+     181.906204453 seconds time elapsed
+
+       0.000000000 seconds user
+       0.000000000 seconds sys
+
+
