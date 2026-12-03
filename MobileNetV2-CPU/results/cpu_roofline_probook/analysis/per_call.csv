@@ -1,0 +1,605 @@
+threads,call_index,operation,shape,flops,useful_bytes,mean_ms,intensity,gflops
+1,0,Conv2D,"batch_size=1, input_channels=3, input_height=224, input_width=224, output_channels=32, output_height=112, output_width=112, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",21547200,2211200,23.858845583333334,9.744573082489147,0.9031115912436207
+1,1,BatchNorm2D,"batch_size=1, channels=32, input_height=112, input_width=112",1605696,3211776,0.42957717777777776,0.4999402199904352,3.73785220226628
+1,2,ReLU6,size=401408,0,3211264,0.42077098888888886,0.0,0.0
+1,3,Depthwise Conv2D,"batch_size=1, channels=32, input_height=112, input_width=112, output_height=112, output_width=112, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",7139584,3212416,4.781469344444445,2.2224967127545123,1.4931778258278352
+1,4,BatchNorm2D,"batch_size=1, channels=32, input_height=112, input_width=112",1605696,3211776,2.3288097277777777,0.4999402199904352,0.6894921387726274
+1,5,ReLU6,size=401408,0,3211264,0.4953786777777778,0.0,0.0
+1,6,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=112, input_width=112, output_channels=16",12845056,2410496,4.330433419444445,5.328802039082413,2.966228724894679
+1,7,BatchNorm2D,"batch_size=1, channels=16, input_height=112, input_width=112",802848,1605888,0.18979313611111112,0.4999402199904352,4.230121365031802
+1,8,Pointwise Conv2D,"batch_size=1, input_channels=16, input_height=112, input_width=112, output_channels=96",38535168,5625856,12.756013258333333,6.849654168183473,3.020941356800918
+1,9,BatchNorm2D,"batch_size=1, channels=96, input_height=112, input_width=112",4817088,9635328,1.7032191722222223,0.4999402199904352,2.828225561666884
+1,10,ReLU6,size=1204224,0,9633792,2.5750219666666667,0.0,0.0
+1,11,Depthwise Conv2D,"batch_size=1, channels=96, input_height=112, input_width=112, output_height=56, output_width=56, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",5354688,6024576,3.721536625,0.8888074447064822,1.4388379155075492
+1,12,BatchNorm2D,"batch_size=1, channels=96, input_height=56, input_width=56",1204416,2409984,0.2978927388888889,0.49976099426386233,4.043119696345588
+1,13,ReLU6,size=301056,0,2408448,0.7953707361111112,0.0,0.0
+1,14,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=56, input_width=56, output_channels=24",14450688,1514496,6.47009646111111,9.54158215010142,2.233457891525528
+1,15,BatchNorm2D,"batch_size=1, channels=24, input_height=56, input_width=56",301104,602496,0.07246123888888889,0.49976099426386233,4.155380236621526
+1,16,Pointwise Conv2D,"batch_size=1, input_channels=24, input_height=56, input_width=56, output_channels=144",21676032,2121216,7.020835638888888,10.218682114409848,3.0873863333212044
+1,17,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,0.7394577166666667,0.49976099426386233,2.4431741792403137
+1,18,ReLU6,size=451584,0,3612672,0.9596742944444445,0.0,0.0
+1,19,Depthwise Conv2D,"batch_size=1, channels=144, input_height=56, input_width=56, output_height=56, output_width=56, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",7936128,3617856,5.41335253888889,2.193599745263493,1.4660282963261284
+1,20,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,0.750384213888889,0.49976099426386233,2.407598622893619
+1,21,ReLU6,size=451584,0,3612672,1.3174787583333334,0.0,0.0
+1,22,Pointwise Conv2D,"batch_size=1, input_channels=144, input_height=56, input_width=56, output_channels=24",21676032,2121216,10.637990091666666,10.218682114409848,2.0376059587590754
+1,23,BatchNorm2D,"batch_size=1, channels=24, input_height=56, input_width=56",301104,602496,0.07426889722222223,0.49976099426386233,4.054240890356263
+1,24,LayerAdd,size=75264,150528,903168,0.0702733388888889,0.16666666666666666,2.1420356906337403
+1,25,Pointwise Conv2D,"batch_size=1, input_channels=24, input_height=56, input_width=56, output_channels=144",21676032,2121216,6.7306009583333335,10.218682114409848,3.2205195545224434
+1,26,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,0.45600811666666663,0.49976099426386233,3.9618242175294616
+1,27,ReLU6,size=451584,0,3612672,1.2141068972222222,0.0,0.0
+1,28,Depthwise Conv2D,"batch_size=1, channels=144, input_height=56, input_width=56, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",1984032,2263104,1.4020900361111113,0.8766861796894884,1.4150532055009708
+1,29,BatchNorm2D,"batch_size=1, channels=144, input_height=28, input_width=28",451872,905472,0.101568175,0.49904580152671757,4.448952636984961
+1,30,ReLU6,size=112896,0,903168,0.269725075,0.0,0.0
+1,31,Pointwise Conv2D,"batch_size=1, input_channels=144, input_height=28, input_width=28, output_channels=32",7225344,570368,3.425438902777777,12.66786355475763,2.1093191865546865
+1,32,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.02380141111111111,0.49904580152671757,4.2189095231048395
+1,33,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,3.2239064722222226,13.250704225352113,2.9882355716602023
+1,34,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.14477513333333336,0.49904580152671757,4.16159865391248
+1,35,ReLU6,size=150528,0,1204224,0.2754657833333334,0.0,0.0
+1,36,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",2582016,1211136,1.8131784277777778,2.131896005072923,1.42402753112638
+1,37,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.14329290833333333,0.49904580152671757,4.204646322052807
+1,38,ReLU6,size=150528,0,1204224,0.4312048888888889,0.0,0.0
+1,39,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=28, input_width=28, output_channels=32",9633792,727040,4.710247613888889,13.250704225352113,2.0452835582556816
+1,40,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.02410654722222222,0.49904580152671757,4.165507365046173
+1,41,LayerAdd,size=25088,50176,301056,0.022390494444444447,0.16666666666666666,2.240950959099955
+1,42,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,3.2067207166666667,13.250704225352113,3.0042504013302938
+1,43,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.14331663888888888,0.49904580152671757,4.203950111243578
+1,44,ReLU6,size=150528,0,1204224,0.33624285833333334,0.0,0.0
+1,45,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",2582016,1211136,1.806943691666667,2.131896005072923,1.4289410411114865
+1,46,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.13998081944444446,0.49904580152671757,4.304132540380779
+1,47,ReLU6,size=150528,0,1204224,0.41621676388888884,0.0,0.0
+1,48,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=28, input_width=28, output_channels=32",9633792,727040,4.679959372222222,13.250704225352113,2.0585204344253762
+1,49,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.023557705555555555,0.49904580152671757,4.262554337611167
+1,50,LayerAdd,size=25088,50176,301056,0.021584897222222225,0.16666666666666666,2.3245883213352747
+1,51,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,3.1926629722222226,13.250704225352113,3.017478538705415
+1,52,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.14126877222222223,0.49904580152671757,4.264891600050479
+1,53,ReLU6,size=150528,0,1204224,0.39315952500000007,0.0,0.0
+1,54,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",645504,759552,0.4786878111111111,0.8498483316481295,1.3484863934631672
+1,55,BatchNorm2D,"batch_size=1, channels=192, input_height=14, input_width=14",150912,304128,0.03445521666666666,0.4962121212121212,4.379946336137779
+1,56,ReLU6,size=37632,0,301056,0.07158080833333333,0.0,0.0
+1,57,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=14, input_width=14, output_channels=64",4816896,249856,2.3303710444444445,19.278688524590162,2.06700817515021
+1,58,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.011474805555555554,0.4962121212121212,4.383865134485455
+1,59,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,3.522620847222222,21.430523917995444,2.7348364805133
+1,60,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.06876146388888889,0.4962121212121212,4.389435345467849
+1,61,ReLU6,size=75264,0,602112,0.14294799722222223,0.0,0.0
+1,62,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.9073021861111111,1.9950124688279303,1.3543448024377596
+1,63,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.06734739722222222,0.4962121212121212,4.481598583596175
+1,64,ReLU6,size=75264,0,602112,0.21561532500000002,0.0,0.0
+1,65,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,4.91603258611111,21.430523917995444,1.9596680516759823
+1,66,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.011861580555555556,0.4962121212121212,4.240918802042729
+1,67,LayerAdd,size=12544,25088,150528,0.010803841666666666,0.16666666666666666,2.322136955913059
+1,68,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,3.5146163944444444,21.430523917995444,2.741065003631161
+1,69,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.06816755,0.4962121212121212,4.427678565534481
+1,70,ReLU6,size=75264,0,602112,0.189359475,0.0,0.0
+1,71,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.9046276138888888,1.9950124688279303,1.3583489837520346
+1,72,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.09918715277777777,0.4962121212121212,3.042974735611341
+1,73,ReLU6,size=75264,0,602112,0.2040654,0.0,0.0
+1,74,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,4.907562913888889,21.430523917995444,1.9630501267208238
+1,75,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.011452438888888888,0.4962121212121212,4.3924268435786855
+1,76,LayerAdd,size=12544,25088,150528,0.010726122222222223,0.16666666666666666,2.3389627192596265
+1,77,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,3.508114113888889,21.430523917995444,2.7461455606187637
+1,78,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.0686826861111111,0.4962121212121212,4.394469947079903
+1,79,ReLU6,size=75264,0,602112,0.2073617888888889,0.0,0.0
+1,80,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.9102854361111111,1.9950124688279303,1.3499062505598634
+1,81,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.14325666944444443,0.4962121212121212,2.1068757299083285
+1,82,ReLU6,size=75264,0,602112,0.1840672111111111,0.0,0.0
+1,83,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,4.910730361111112,21.430523917995444,1.961783948939978
+1,84,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.011731766666666666,0.4962121212121212,4.287845252064907
+1,85,LayerAdd,size=12544,25088,150528,0.010793594444444445,0.16666666666666666,2.3243415461948365
+1,86,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,3.5110440916666663,21.430523917995444,2.7438538931668357
+1,87,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.06878253055555555,0.4962121212121212,4.3880909521963165
+1,88,ReLU6,size=75264,0,602112,0.2102730111111111,0.0,0.0
+1,89,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.9101900888888889,1.9950124688279303,1.3500476603739477
+1,90,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.06745114166666667,0.4962121212121212,4.474705580100756
+1,91,ReLU6,size=75264,0,602112,0.19359477777777778,0.0,0.0
+1,92,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=96",14450688,523776,7.336345783333334,27.589442815249267,1.9697392171493586
+1,93,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.017292586111111112,0.4962121212121212,4.363488463504993
+1,94,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,9.16319358888889,28.97741273100616,2.365554300444327
+1,95,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.10902972777777777,0.4962121212121212,4.152408790038966
+1,96,ReLU6,size=112896,0,903168,0.30205775,0.0,0.0
+1,97,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1843200,923904,1.37084065,1.9950124688279303,1.344576410102808
+1,98,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.1803653305555556,0.4962121212121212,2.5101054543325865
+1,99,ReLU6,size=112896,0,903168,0.2682688722222222,0.0,0.0
+1,100,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=14, input_width=14, output_channels=96",21676032,748032,11.170512502777777,28.97741273100616,1.9404688902688942
+1,101,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.018149319444444444,0.4962121212121212,4.157511262665956
+1,102,LayerAdd,size=18816,37632,225792,0.016652594444444443,0.16666666666666666,2.259828048148654
+1,103,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,9.146418755555555,28.97741273100616,2.3698928049663075
+1,104,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.10832185,0.4962121212121212,4.179544570185978
+1,105,ReLU6,size=112896,0,903168,0.30012180555555557,0.0,0.0
+1,106,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1843200,923904,1.362778675,1.9950124688279303,1.3525307034907925
+1,107,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.16291909444444444,0.4962121212121212,2.7789007884179187
+1,108,ReLU6,size=112896,0,903168,0.24220219722222222,0.0,0.0
+1,109,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=14, input_width=14, output_channels=96",21676032,748032,11.157547702777778,28.97741273100616,1.9427236680873472
+1,110,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.017771502777777778,0.4962121212121212,4.245898669546016
+1,111,LayerAdd,size=18816,37632,225792,0.01659679722222222,0.16666666666666666,2.2674254252870414
+1,112,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,9.168633269444445,28.97741273100616,2.3641508350255362
+1,113,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.10647894999999999,0.4962121212121212,4.251882649105763
+1,114,ReLU6,size=112896,0,903168,0.25351579166666666,0.0,0.0
+1,115,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",460800,585216,0.3351410777777778,0.7874015748031497,1.3749433613313824
+1,116,BatchNorm2D,"batch_size=1, channels=576, input_height=7, input_width=7",114048,235008,0.030660902777777777,0.4852941176470588,3.7196556417986173
+1,117,ReLU6,size=28224,0,225792,0.044996263888888895,0.0,0.0
+1,118,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=7, input_width=7, output_channels=160",9031680,512896,4.658044972222222,17.60918392812578,1.9389422072692528
+1,119,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.00803923611111111,0.4852941176470588,3.9406729149570254
+1,120,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,7.011052861111111,18.050652340752112,2.1470099139452836
+1,121,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.045665425,0.4852941176470588,4.162448942498619
+1,122,ReLU6,size=47040,0,376320,0.12025492500000001,0.0,0.0
+1,123,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.5371031277777778,1.6869158878504673,1.2904784279840817
+1,124,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.04359768055555555,0.4852941176470588,4.359864964783741
+1,125,ReLU6,size=47040,0,376320,0.10987646111111112,0.0,0.0
+1,126,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=160",15052800,833920,8.101380122222222,18.050652340752112,1.8580537850223713
+1,127,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.007931027777777778,0.4852941176470588,3.9944381595491683
+1,128,LayerAdd,size=7840,15680,94080,0.007059858333333333,0.16666666666666666,2.221007739768149
+1,129,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,7.007663711111111,18.050652340752112,2.1480482826441567
+1,130,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.04630311666666667,0.4852941176470588,4.105123233245278
+1,131,ReLU6,size=47040,0,376320,0.11372444444444443,0.0,0.0
+1,132,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.5382677972222223,1.6869158878504673,1.2876861732708254
+1,133,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.05495092499999999,0.4852941176470588,3.459086448499275
+1,134,ReLU6,size=47040,0,376320,0.09780333333333333,0.0,0.0
+1,135,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=160",15052800,833920,8.071779363888888,18.050652340752112,1.8648676235307475
+1,136,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.007693122222222222,0.4852941176470588,4.117963953372493
+1,137,LayerAdd,size=7840,15680,94080,0.006756772222222223,0.16666666666666666,2.3206346883250464
+1,138,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,7.003506633333334,18.050652340752112,2.1493233016094946
+1,139,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.046029636111111105,0.4852941176470588,4.129513419162498
+1,140,ReLU6,size=47040,0,376320,0.09135059999999999,0.0,0.0
+1,141,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.5385850027777778,1.6869158878504673,1.2869277763495095
+1,142,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.04704928055555555,0.4852941176470588,4.040019268212922
+1,143,ReLU6,size=47040,0,376320,0.05419156944444444,0.0,0.0
+1,144,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=320",30105600,1479680,16.12796808611111,20.346020761245676,1.866670360411116
+1,145,BatchNorm2D,"batch_size=1, channels=320, input_height=7, input_width=7",63360,130560,0.015762691666666665,0.4852941176470588,4.019618053811664
+1,146,Pointwise Conv2D,"batch_size=1, input_channels=320, input_height=7, input_width=7, output_channels=1280",40140800,1952000,19.893369483333334,20.56393442622951,2.017797941853438
+1,147,BatchNorm2D,"batch_size=1, channels=1280, input_height=7, input_width=7",253440,522240,0.06304753611111112,0.4852941176470588,4.019824019028322
+1,148,ReLU6,size=62720,0,501760,0.14420409722222222,0.0,0.0
+1,149,GlobalAvgPool2D,"batch_size=1, channels=1280, input_height=7, input_width=7",64000,256000,0.041029805555555555,0.25,1.5598416598231775
+1,150,Linear,"batch_size=1, in_features=1280, out_features=1000",2561000,5133120,1.4473396888888888,0.4989168381023627,1.7694533077898662
+2,0,Conv2D,"batch_size=1, input_channels=3, input_height=224, input_width=224, output_channels=32, output_height=112, output_width=112, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",21547200,2211200,12.78385506388889,9.744573082489147,1.685500961354397
+2,1,BatchNorm2D,"batch_size=1, channels=32, input_height=112, input_width=112",1605696,3211776,0.4355404861111111,0.4999402199904352,3.6866744911295557
+2,2,ReLU6,size=401408,0,3211264,0.4316296777777778,0.0,0.0
+2,3,Depthwise Conv2D,"batch_size=1, channels=32, input_height=112, input_width=112, output_height=112, output_width=112, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",7139584,3212416,2.5651144416666667,2.2224967127545123,2.783339364524064
+2,4,BatchNorm2D,"batch_size=1, channels=32, input_height=112, input_width=112",1605696,3211776,2.4604457472222223,0.4999402199904352,0.6526037006964238
+2,5,ReLU6,size=401408,0,3211264,0.5176671861111111,0.0,0.0
+2,6,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=112, input_width=112, output_channels=16",12845056,2410496,2.3234056583333333,5.328802039082413,5.528546405113881
+2,7,BatchNorm2D,"batch_size=1, channels=16, input_height=112, input_width=112",802848,1605888,0.19599061111111113,0.4999402199904352,4.096359491143424
+2,8,Pointwise Conv2D,"batch_size=1, input_channels=16, input_height=112, input_width=112, output_channels=96",38535168,5625856,7.0085375249999995,6.849654168183473,5.498317996092916
+2,9,BatchNorm2D,"batch_size=1, channels=96, input_height=112, input_width=112",4817088,9635328,1.916233775,0.4999402199904352,2.513831069489421
+2,10,ReLU6,size=1204224,0,9633792,2.6906491999999997,0.0,0.0
+2,11,Depthwise Conv2D,"batch_size=1, channels=96, input_height=112, input_width=112, output_height=56, output_width=56, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",5354688,6024576,1.9884411749999997,0.8888074447064822,2.6929074228207934
+2,12,BatchNorm2D,"batch_size=1, channels=96, input_height=56, input_width=56",1204416,2409984,0.31194637222222227,0.49976099426386233,3.8609713311299747
+2,13,ReLU6,size=301056,0,2408448,0.8242948694444444,0.0,0.0
+2,14,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=56, input_width=56, output_channels=24",14450688,1514496,3.4367010611111115,9.54158215010142,4.204813785964841
+2,15,BatchNorm2D,"batch_size=1, channels=24, input_height=56, input_width=56",301104,602496,0.0730044,0.49976099426386233,4.124463730953203
+2,16,Pointwise Conv2D,"batch_size=1, input_channels=24, input_height=56, input_width=56, output_channels=144",21676032,2121216,3.6863249222222225,10.218682114409848,5.880119755404812
+2,17,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,0.7574154888888889,0.49976099426386233,2.3852482904069947
+2,18,ReLU6,size=451584,0,3612672,1.0118678472222222,0.0,0.0
+2,19,Depthwise Conv2D,"batch_size=1, channels=144, input_height=56, input_width=56, output_height=56, output_width=56, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",7936128,3617856,2.8947229000000005,2.193599745263493,2.7415846953779233
+2,20,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,0.7930579638888889,0.49976099426386233,2.27804786316113
+2,21,ReLU6,size=451584,0,3612672,1.3830563027777778,0.0,0.0
+2,22,Pointwise Conv2D,"batch_size=1, input_channels=144, input_height=56, input_width=56, output_channels=24",21676032,2121216,5.6371177,10.218682114409848,3.845233176522108
+2,23,BatchNorm2D,"batch_size=1, channels=24, input_height=56, input_width=56",301104,602496,0.07443351111111111,0.49976099426386233,4.0452747090020384
+2,24,LayerAdd,size=75264,150528,903168,0.07243324166666666,0.16666666666666666,2.0781618568546283
+2,25,Pointwise Conv2D,"batch_size=1, input_channels=24, input_height=56, input_width=56, output_channels=144",21676032,2121216,3.6070413083333337,10.218682114409848,6.00936616664798
+2,26,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,0.4646610583333334,0.49976099426386233,3.8880469271087144
+2,27,ReLU6,size=451584,0,3612672,1.2718136444444446,0.0,0.0
+2,28,Depthwise Conv2D,"batch_size=1, channels=144, input_height=56, input_width=56, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",1984032,2263104,0.7452205999999999,0.8766861796894884,2.662341862261994
+2,29,BatchNorm2D,"batch_size=1, channels=144, input_height=28, input_width=28",451872,905472,0.1085776138888889,0.49904580152671757,4.161741852813377
+2,30,ReLU6,size=112896,0,903168,0.28635225277777776,0.0,0.0
+2,31,Pointwise Conv2D,"batch_size=1, input_channels=144, input_height=28, input_width=28, output_channels=32",7225344,570368,1.806696852777778,12.66786355475763,3.999201077309183
+2,32,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.02411785,0.49904580152671757,4.1635552091086065
+2,33,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.7052090000000002,13.250704225352113,5.649625353842255
+2,34,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.14812495833333333,0.49904580152671757,4.067484688462641
+2,35,ReLU6,size=150528,0,1204224,0.2901337666666667,0.0,0.0
+2,36,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",2582016,1211136,0.9702427277777778,2.131896005072923,2.661206238477862
+2,37,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.1471687111111111,0.49904580152671757,4.093913682135334
+2,38,ReLU6,size=150528,0,1204224,0.45196094166666667,0.0,0.0
+2,39,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=28, input_width=28, output_channels=32",9633792,727040,2.487636777777778,13.250704225352113,3.872668263333013
+2,40,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.02426856111111111,0.49904580152671757,4.137698957109804
+2,41,LayerAdd,size=25088,50176,301056,0.022962961111111114,0.16666666666666666,2.1850840471841972
+2,42,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.7145841222222222,13.250704225352113,5.618733939699572
+2,43,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.14392559444444444,0.49904580152671757,4.186163012392939
+2,44,ReLU6,size=150528,0,1204224,0.3576525944444444,0.0,0.0
+2,45,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",2582016,1211136,0.9667111527777777,2.131896005072923,2.6709281180637623
+2,46,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.1459204638888889,0.49904580152671757,4.128934242278523
+2,47,ReLU6,size=150528,0,1204224,0.43485316944444447,0.0,0.0
+2,48,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=28, input_width=28, output_channels=32",9633792,727040,2.4874332277777778,13.250704225352113,3.8729851689754238
+2,49,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.024022855555555556,0.49904580152671757,4.1800193056889805
+2,50,LayerAdd,size=25088,50176,301056,0.022587194444444444,0.16666666666666666,2.221435695496096
+2,51,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.7134189666666664,13.250704225352113,5.62255477931463
+2,52,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.14358617222222222,0.49904580152671757,4.1960586501849395
+2,53,ReLU6,size=150528,0,1204224,0.4133941694444445,0.0,0.0
+2,54,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",645504,759552,0.2570654666666667,0.8498483316481295,2.511049066100412
+2,55,BatchNorm2D,"batch_size=1, channels=192, input_height=14, input_width=14",150912,304128,0.036749391666666666,0.4962121212121212,4.106516955949611
+2,56,ReLU6,size=37632,0,301056,0.07649761944444446,0.0,0.0
+2,57,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=14, input_width=14, output_channels=64",4816896,249856,1.2269488444444443,19.278688524590162,3.925914288774659
+2,58,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.012240888888888888,0.4962121212121212,4.109505482535764
+2,59,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.8688018916666667,21.430523917995444,5.155063275009973
+2,60,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07321205,0.4962121212121212,4.122600036469406
+2,61,ReLU6,size=75264,0,602112,0.15375816944444445,0.0,0.0
+2,62,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.4882043,1.9950124688279303,2.516979059791157
+2,63,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07290400555555555,0.4962121212121212,4.140019436517777
+2,64,ReLU6,size=75264,0,602112,0.2302015861111111,0.0,0.0
+2,65,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,2.601644005555556,21.430523917995444,3.7029631953595423
+2,66,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.012241252777777777,0.4962121212121212,4.109383321559998
+2,67,LayerAdd,size=12544,25088,150528,0.011232547222222222,0.16666666666666666,2.2335094172020447
+2,68,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.86127275,21.430523917995444,5.175916318551378
+2,69,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07266344444444443,0.4962121212121212,4.153725471007125
+2,70,ReLU6,size=75264,0,602112,0.2026683833333333,0.0,0.0
+2,71,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.4913939194444445,1.9950124688279303,2.5006414434050086
+2,72,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.10393858333333333,0.4962121212121212,2.903868710929451
+2,73,ReLU6,size=75264,0,602112,0.2126221888888889,0.0,0.0
+2,74,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,2.598847872222222,21.430523917995444,3.706947260349772
+2,75,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.012234202777777778,0.4962121212121212,4.111751367352865
+2,76,LayerAdd,size=12544,25088,150528,0.011105155555555555,0.16666666666666666,2.2591308941592696
+2,77,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.860515772222222,21.430523917995444,5.1780222150405555
+2,78,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07303038055555555,0.4962121212121212,4.132855363808449
+2,79,ReLU6,size=75264,0,602112,0.2220506833333333,0.0,0.0
+2,80,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.4884977611111111,1.9950124688279303,2.5154670048129533
+2,81,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.15173239444444445,0.4962121212121212,1.9891862980552273
+2,82,ReLU6,size=75264,0,602112,0.19297415555555555,0.0,0.0
+2,83,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,2.6024854583333332,21.430523917995444,3.7017659288554143
+2,84,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.01216731111111111,0.4962121212121212,4.134356353727383
+2,85,LayerAdd,size=12544,25088,150528,0.010900369444444445,0.16666666666666666,2.3015733666519456
+2,86,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.8643683944444445,21.430523917995444,5.167322096162617
+2,87,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07225825833333334,0.4962121212121212,4.177017367449695
+2,88,ReLU6,size=75264,0,602112,0.22157015277777778,0.0,0.0
+2,89,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.4884930527777778,1.9950124688279303,2.5154912501058595
+2,90,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.071369425,0.4962121212121212,4.2290378547956635
+2,91,ReLU6,size=75264,0,602112,0.20624538611111112,0.0,0.0
+2,92,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=96",14450688,523776,3.898271641666667,27.589442815249267,3.7069474188365574
+2,93,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.018272408333333334,0.4962121212121212,4.129504913829549
+2,94,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,4.861245180555556,28.97741273100616,4.458946462256571
+2,95,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.11156581944444444,0.4962121212121212,4.0580170723834055
+2,96,ReLU6,size=112896,0,903168,0.3166605666666667,0.0,0.0
+2,97,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1843200,923904,0.7319054500000001,1.9950124688279303,2.518358074803241
+2,98,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.1887318638888889,0.4962121212121212,2.3988318171145537
+2,99,ReLU6,size=112896,0,903168,0.28215121666666665,0.0,0.0
+2,100,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=14, input_width=14, output_channels=96",21676032,748032,5.955184013888889,28.97741273100616,3.639859314077684
+2,101,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.01844817777777778,0.4962121212121212,4.090160063987048
+2,102,LayerAdd,size=18816,37632,225792,0.016965169444444445,0.16666666666666666,2.2181918148965667
+2,103,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,4.860882386111111,28.97741273100616,4.459279258007648
+2,104,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.10837196666666667,0.4962121212121212,4.177611737844873
+2,105,ReLU6,size=112896,0,903168,0.3193690944444444,0.0,0.0
+2,106,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1843200,923904,0.7291339722222222,1.9950124688279303,2.527930490445229
+2,107,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.17123685555555557,0.4962121212121212,2.64391680477405
+2,108,ReLU6,size=112896,0,903168,0.2543614333333334,0.0,0.0
+2,109,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=14, input_width=14, output_channels=96",21676032,748032,5.956899516666666,28.97741273100616,3.6388110860948975
+2,110,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.018432005555555554,0.4962121212121212,4.0937487661106395
+2,111,LayerAdd,size=18816,37632,225792,0.01705278611111111,0.16666666666666666,2.206794816682774
+2,112,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,4.863339752777778,28.97741273100616,4.4570260565528805
+2,113,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.10881277500000001,0.4962121212121212,4.160687933930551
+2,114,ReLU6,size=112896,0,903168,0.2720416305555555,0.0,0.0
+2,115,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",460800,585216,0.17960528611111112,0.7874015748031497,2.565626045744168
+2,116,BatchNorm2D,"batch_size=1, channels=576, input_height=7, input_width=7",114048,235008,0.032270180555555555,0.4852941176470588,3.5341605791036015
+2,117,ReLU6,size=28224,0,225792,0.047970741666666664,0.0,0.0
+2,118,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=7, input_width=7, output_channels=160",9031680,512896,2.4794316249999997,17.60918392812578,3.642641284774288
+2,119,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.00811199722222222,0.4852941176470588,3.9053267810811083
+2,120,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,3.7242660499999998,18.050652340752112,4.0418165077116335
+2,121,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.047356083333333326,0.4852941176470588,4.013845458080888
+2,122,ReLU6,size=47040,0,376320,0.1274654,0.0,0.0
+2,123,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.29171135555555555,1.6869158878504673,2.3760473728558615
+2,124,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.04664639444444444,0.4852941176470588,4.0749130187625555
+2,125,ReLU6,size=47040,0,376320,0.11674091944444444,0.0,0.0
+2,126,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=160",15052800,833920,4.3646298777777774,18.050652340752112,3.4488147727348726
+2,127,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.008086122222222223,0.4852941176470588,3.9178235412936564
+2,128,LayerAdd,size=7840,15680,94080,0.0070656,0.16666666666666666,2.2192028985507246
+2,129,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,3.730960975,18.050652340752112,4.0345637761595725
+2,130,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.04687875833333334,0.4852941176470588,4.054714901969637
+2,131,ReLU6,size=47040,0,376320,0.12069438333333334,0.0,0.0
+2,132,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.2926820111111111,1.6869158878504673,2.368167409294145
+2,133,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.05896506388888889,0.4852941176470588,3.22360373183311
+2,134,ReLU6,size=47040,0,376320,0.10219346666666666,0.0,0.0
+2,135,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=160",15052800,833920,4.341240897222223,18.050652340752112,3.46739569546386
+2,136,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.007984938888888888,0.4852941176470588,3.9674693120172773
+2,137,LayerAdd,size=7840,15680,94080,0.006893747222222222,0.16666666666666666,2.2745249418857427
+2,138,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,3.730501972222222,18.050652340752112,4.035060190849651
+2,139,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.047403041666666666,0.4852941176470588,4.00986926823437
+2,140,ReLU6,size=47040,0,376320,0.09616485,0.0,0.0
+2,141,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.2887071555555556,1.6869158878504673,2.4007718086039045
+2,142,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.0505149111111111,0.4852941176470588,3.762849341294606
+2,143,ReLU6,size=47040,0,376320,0.05703634444444445,0.0,0.0
+2,144,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=320",30105600,1479680,8.602365522222222,20.346020761245676,3.4996885359299306
+2,145,BatchNorm2D,"batch_size=1, channels=320, input_height=7, input_width=7",63360,130560,0.016129516666666666,0.4852941176470588,3.9282020229992427
+2,146,Pointwise Conv2D,"batch_size=1, input_channels=320, input_height=7, input_width=7, output_channels=1280",40140800,1952000,10.566804622222223,20.56393442622951,3.7987642844822753
+2,147,BatchNorm2D,"batch_size=1, channels=1280, input_height=7, input_width=7",253440,522240,0.06538628333333334,0.4852941176470588,3.8760422993915387
+2,148,ReLU6,size=62720,0,501760,0.1517729388888889,0.0,0.0
+2,149,GlobalAvgPool2D,"batch_size=1, channels=1280, input_height=7, input_width=7",64000,256000,0.04262500555555556,0.25,1.50146607996532
+2,150,Linear,"batch_size=1, in_features=1280, out_features=1000",2561000,5133120,1.5259044277777778,0.4989168381023627,1.6783488882915585
+3,0,Conv2D,"batch_size=1, input_channels=3, input_height=224, input_width=224, output_channels=32, output_height=112, output_width=112, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",21547200,2211200,9.755630338888889,9.744573082489147,2.208693774927731
+3,1,BatchNorm2D,"batch_size=1, channels=32, input_height=112, input_width=112",1605696,3211776,0.4864668027777777,0.4999402199904352,3.3007308840630096
+3,2,ReLU6,size=401408,0,3211264,0.4613778027777778,0.0,0.0
+3,3,Depthwise Conv2D,"batch_size=1, channels=32, input_height=112, input_width=112, output_height=112, output_width=112, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",7139584,3212416,1.928257838888889,2.2224967127545123,3.7026085702905838
+3,4,BatchNorm2D,"batch_size=1, channels=32, input_height=112, input_width=112",1605696,3211776,2.7093217666666667,0.4999402199904352,0.5926560734701956
+3,5,ReLU6,size=401408,0,3211264,0.5469810027777778,0.0,0.0
+3,6,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=112, input_width=112, output_channels=16",12845056,2410496,1.8741837888888888,5.328802039082413,6.8536800265544935
+3,7,BatchNorm2D,"batch_size=1, channels=16, input_height=112, input_width=112",802848,1605888,0.2115607388888889,0.4999402199904352,3.794881811325368
+3,8,Pointwise Conv2D,"batch_size=1, input_channels=16, input_height=112, input_width=112, output_channels=96",38535168,5625856,5.466553258333334,6.849654168183473,7.049262337516999
+3,9,BatchNorm2D,"batch_size=1, channels=96, input_height=112, input_width=112",4817088,9635328,2.264358122222222,0.4999402199904352,2.127352538772688
+3,10,ReLU6,size=1204224,0,9633792,2.9173048527777774,0.0,0.0
+3,11,Depthwise Conv2D,"batch_size=1, channels=96, input_height=112, input_width=112, output_height=56, output_width=56, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",5354688,6024576,1.4647511666666668,0.8888074447064822,3.6556980611154994
+3,12,BatchNorm2D,"batch_size=1, channels=96, input_height=56, input_width=56",1204416,2409984,0.35082353055555554,0.49976099426386233,3.433110652790924
+3,13,ReLU6,size=301056,0,2408448,0.9130899083333333,0.0,0.0
+3,14,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=56, input_width=56, output_channels=24",14450688,1514496,2.5174631555555558,9.54158215010142,5.740178547642342
+3,15,BatchNorm2D,"batch_size=1, channels=24, input_height=56, input_width=56",301104,602496,0.08003647222222222,0.49976099426386233,3.7620848550643404
+3,16,Pointwise Conv2D,"batch_size=1, input_channels=24, input_height=56, input_width=56, output_channels=144",21676032,2121216,2.889999716666667,10.218682114409848,7.5003578287548045
+3,17,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,1.0277250444444446,0.49976099426386233,1.7578865181558396
+3,18,ReLU6,size=451584,0,3612672,1.1029507888888888,0.0,0.0
+3,19,Depthwise Conv2D,"batch_size=1, channels=144, input_height=56, input_width=56, output_height=56, output_width=56, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",7936128,3617856,2.1265534138888893,2.193599745263493,3.7319203685022773
+3,20,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,1.043115477777778,0.49976099426386233,1.7319501421345773
+3,21,ReLU6,size=451584,0,3612672,1.5076556444444444,0.0,0.0
+3,22,Pointwise Conv2D,"batch_size=1, input_channels=144, input_height=56, input_width=56, output_channels=24",21676032,2121216,4.121738019444445,10.218682114409848,5.258954328912355
+3,23,BatchNorm2D,"batch_size=1, channels=24, input_height=56, input_width=56",301104,602496,0.08131605,0.49976099426386233,3.702885223765788
+3,24,LayerAdd,size=75264,150528,903168,0.08104033333333334,0.16666666666666666,1.8574454695398586
+3,25,Pointwise Conv2D,"batch_size=1, input_channels=24, input_height=56, input_width=56, output_channels=144",21676032,2121216,2.6771537444444444,10.218682114409848,8.096670594649824
+3,26,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,0.5221214333333333,0.49976099426386233,3.460160576948798
+3,27,ReLU6,size=451584,0,3612672,1.3997090888888888,0.0,0.0
+3,28,Depthwise Conv2D,"batch_size=1, channels=144, input_height=56, input_width=56, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",1984032,2263104,0.5404686666666666,0.8766861796894884,3.6709473136278024
+3,29,BatchNorm2D,"batch_size=1, channels=144, input_height=28, input_width=28",451872,905472,0.11500514444444446,0.49904580152671757,3.929145971537698
+3,30,ReLU6,size=112896,0,903168,0.31164249166666663,0.0,0.0
+3,31,Pointwise Conv2D,"batch_size=1, input_channels=144, input_height=28, input_width=28, output_channels=32",7225344,570368,1.3571323805555557,12.66786355475763,5.323978783147325
+3,32,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.026115280555555554,0.49904580152671757,3.845105159271908
+3,33,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.2601914527777776,13.250704225352113,7.644705079347038
+3,34,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.167285075,0.49904580152671757,3.6016123972805105
+3,35,ReLU6,size=150528,0,1204224,0.32298847777777784,0.0,0.0
+3,36,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",2582016,1211136,0.7214144333333334,2.131896005072923,3.5791022201616607
+3,37,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.1651805611111111,0.49904580152671757,3.6474994148659072
+3,38,ReLU6,size=150528,0,1204224,0.4956773555555556,0.0,0.0
+3,39,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=28, input_width=28, output_channels=32",9633792,727040,1.8744272472222223,13.250704225352113,5.139592381767094
+3,40,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.026031436111111115,0.49904580152671757,3.8574898277371257
+3,41,LayerAdd,size=25088,50176,301056,0.024244805555555558,0.16666666666666666,2.0695567091690887
+3,42,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.2617878194444445,13.250704225352113,7.635033284947769
+3,43,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.16721636944444446,0.49904580152671757,3.6030922211845517
+3,44,ReLU6,size=150528,0,1204224,0.3966159888888889,0.0,0.0
+3,45,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",2582016,1211136,0.7192556888888889,2.131896005072923,3.589844390370712
+3,46,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.16488304999999998,0.49904580152671757,3.654080877324868
+3,47,ReLU6,size=150528,0,1204224,0.4779193472222223,0.0,0.0
+3,48,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=28, input_width=28, output_channels=32",9633792,727040,1.8728679361111114,13.250704225352113,5.143871500093031
+3,49,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.026554755555555552,0.49904580152671757,3.781469567284036
+3,50,LayerAdd,size=25088,50176,301056,0.024037311111111112,0.16666666666666666,2.0874214993542446
+3,51,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.259480075,13.250704225352113,7.649022950998252
+3,52,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.16598548055555556,0.49904580152671757,3.6298114629269866
+3,53,ReLU6,size=150528,0,1204224,0.4582646194444444,0.0,0.0
+3,54,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",645504,759552,0.19089096388888885,0.8498483316481295,3.381532508661468
+3,55,BatchNorm2D,"batch_size=1, channels=192, input_height=14, input_width=14",150912,304128,0.04012888333333334,0.4962121212121212,3.7606827667353477
+3,56,ReLU6,size=37632,0,301056,0.085422425,0.0,0.0
+3,57,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=14, input_width=14, output_channels=64",4816896,249856,0.9288419444444445,19.278688524590162,5.185915675762322
+3,58,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.013280030555555555,0.4962121212121212,3.787943091663737
+3,59,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.3629117888888889,21.430523917995444,7.068536701009776
+3,60,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07874921111111112,0.4962121212121212,3.83272410912335
+3,61,ReLU6,size=75264,0,602112,0.1686393,0.0,0.0
+3,62,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.36236773888888896,1.9950124688279303,3.3910303488048115
+3,63,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07895943888888889,0.4962121212121212,3.8225195650734602
+3,64,ReLU6,size=75264,0,602112,0.25274578333333336,0.0,0.0
+3,65,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,1.9623763305555555,21.430523917995444,4.909247961257584
+3,66,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.013310702777777777,0.4962121212121212,3.779214429157155
+3,67,LayerAdd,size=12544,25088,150528,0.011997344444444445,0.16666666666666666,2.0911294258636866
+3,68,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.3663658694444445,21.430523917995444,7.05066791804236
+3,69,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07902995833333333,0.4962121212121212,3.819108681886985
+3,70,ReLU6,size=75264,0,602112,0.22213266944444443,0.0,0.0
+3,71,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.3630474472222222,1.9950124688279303,3.3846815599500655
+3,72,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.11429450277777777,0.4962121212121212,2.640756927626125
+3,73,ReLU6,size=75264,0,602112,0.23371301666666666,0.0,0.0
+3,74,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,1.964849447222222,21.430523917995444,4.903068789122565
+3,75,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.013427116666666667,0.4962121212121212,3.74644841843682
+3,76,LayerAdd,size=12544,25088,150528,0.011816716666666668,0.16666666666666666,2.123093978445789
+3,77,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.3660016861111113,21.430523917995444,7.052547663704994
+3,78,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07910663888888889,0.4962121212121212,3.815406699606263
+3,79,ReLU6,size=75264,0,602112,0.24460546388888887,0.0,0.0
+3,80,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.36394576944444446,1.9950124688279303,3.3763271980760683
+3,81,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.16726164444444444,0.4962121212121212,1.8045021678610254
+3,82,ReLU6,size=75264,0,602112,0.21221218611111112,0.0,0.0
+3,83,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,1.9601731388888888,21.430523917995444,4.914765848419314
+3,84,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.013171566666666665,0.4962121212121212,3.819135663436646
+3,85,LayerAdd,size=12544,25088,150528,0.011884408333333334,0.16666666666666666,2.1110011787152496
+3,86,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.3645679111111113,21.430523917995444,7.059957896969452
+3,87,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07871781666666666,0.4962121212121212,3.834252686124213
+3,88,ReLU6,size=75264,0,602112,0.24434588055555556,0.0,0.0
+3,89,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.36151744166666666,1.9950124688279303,3.399006129095708
+3,90,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.07905458611111112,0.4962121212121212,3.817918919666302
+3,91,ReLU6,size=75264,0,602112,0.22675419166666666,0.0,0.0
+3,92,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=96",14450688,523776,2.8618666944444446,27.589442815249267,5.049392422104139
+3,93,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.019970527777777778,0.4962121212121212,3.778367844838018
+3,94,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,3.5841455250000007,28.97741273100616,6.047754436533376
+3,95,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.11887078055555556,0.4962121212121212,3.8086399187764135
+3,96,ReLU6,size=112896,0,903168,0.35031629166666667,0.0,0.0
+3,97,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1843200,923904,0.542330025,1.9950124688279303,3.398668550574901
+3,98,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.20685565833333336,0.4962121212121212,2.1886565910150146
+3,99,ReLU6,size=112896,0,903168,0.3088992611111111,0.0,0.0
+3,100,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=14, input_width=14, output_channels=96",21676032,748032,4.393812772222223,28.97741273100616,4.933308068344727
+3,101,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.020472977777777776,0.4962121212121212,3.6856387389773406
+3,102,LayerAdd,size=18816,37632,225792,0.0186319,0.16666666666666666,2.0197618063643534
+3,103,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,3.6030289166666662,28.97741273100616,6.0160582946565775
+3,104,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.12003141944444443,0.4962121212121212,3.7718124312405155
+3,105,ReLU6,size=112896,0,903168,0.35172526666666665,0.0,0.0
+3,106,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1843200,923904,0.5439225361111111,1.9950124688279303,3.3887178368786617
+3,107,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.18825879722222222,0.4962121212121212,2.404859728629769
+3,108,ReLU6,size=112896,0,903168,0.27785376944444445,0.0,0.0
+3,109,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=14, input_width=14, output_channels=96",21676032,748032,4.399300197222222,28.97741273100616,4.927154553737102
+3,110,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.019974725000000002,0.4962121212121212,3.777573909027533
+3,111,LayerAdd,size=18816,37632,225792,0.01824893333333333,0.16666666666666666,2.0621479246275585
+3,112,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,3.5946922416666665,28.97741273100616,6.030010510705079
+3,113,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.11964049166666667,0.4962121212121212,3.7841369062689827
+3,114,ReLU6,size=112896,0,903168,0.2983944111111111,0.0,0.0
+3,115,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",460800,585216,0.13636388055555557,0.7874015748031497,3.379193948739725
+3,116,BatchNorm2D,"batch_size=1, channels=576, input_height=7, input_width=7",114048,235008,0.03547444444444444,0.4852941176470588,3.2149340683434087
+3,117,ReLU6,size=28224,0,225792,0.05299720277777778,0.0,0.0
+3,118,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=7, input_width=7, output_channels=160",9031680,512896,1.8285914472222222,17.60918392812578,4.9391459277138425
+3,119,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.008819097222222223,0.4852941176470588,3.5922044174967516
+3,120,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,2.7514102944444443,18.050652340752112,5.470939768741184
+3,121,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.05154367777777778,0.4852941176470588,3.6877461639330265
+3,122,ReLU6,size=47040,0,376320,0.14059063333333333,0.0,0.0
+3,123,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.21647855,1.6869158878504673,3.201795281795818
+3,124,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.051369716666666676,0.4852941176470588,3.700234541557071
+3,125,ReLU6,size=47040,0,376320,0.12810903333333334,0.0,0.0
+3,126,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=160",15052800,833920,3.161842841666667,18.050652340752112,4.760767929902989
+3,127,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.00898069722222222,0.4852941176470588,3.5275657575460464
+3,128,LayerAdd,size=7840,15680,94080,0.007597866666666666,0.16666666666666666,2.0637371893864946
+3,129,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,2.7370313527777776,18.050652340752112,5.499681245785916
+3,130,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.051423136111111115,0.4852941176470588,3.6963906594356657
+3,131,ReLU6,size=47040,0,376320,0.13286073333333334,0.0,0.0
+3,132,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.21630991944444444,1.6869158878504673,3.204291332455589
+3,133,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.06449305,0.4852941176470588,2.94729432086093
+3,134,ReLU6,size=47040,0,376320,0.11259171666666666,0.0,0.0
+3,135,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=160",15052800,833920,3.1619095805555553,18.050652340752112,4.760667443676611
+3,136,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.008701277777777778,0.4852941176470588,3.6408445758285817
+3,137,LayerAdd,size=7840,15680,94080,0.007583113888888889,0.16666666666666666,2.0677521437433537
+3,138,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,2.744888822222222,18.050652340752112,5.483937957025695
+3,139,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.05146568333333334,0.4852941176470588,3.6933348143633573
+3,140,ReLU6,size=47040,0,376320,0.10648960833333333,0.0,0.0
+3,141,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.21733133055555554,1.6869158878504673,3.189231843509192
+3,142,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.055704166666666666,0.4852941176470588,3.4123120652255214
+3,143,ReLU6,size=47040,0,376320,0.06277289444444444,0.0,0.0
+3,144,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=320",30105600,1479680,6.278741530555555,20.346020761245676,4.79484620500634
+3,145,BatchNorm2D,"batch_size=1, channels=320, input_height=7, input_width=7",63360,130560,0.017801880555555556,0.4852941176470588,3.5591745378960433
+3,146,Pointwise Conv2D,"batch_size=1, input_channels=320, input_height=7, input_width=7, output_channels=1280",40140800,1952000,7.765830505555555,20.56393442622951,5.168899832578614
+3,147,BatchNorm2D,"batch_size=1, channels=1280, input_height=7, input_width=7",253440,522240,0.06961589444444444,0.4852941176470588,3.640547924041293
+3,148,ReLU6,size=62720,0,501760,0.1679213611111111,0.0,0.0
+3,149,GlobalAvgPool2D,"batch_size=1, channels=1280, input_height=7, input_width=7",64000,256000,0.04696318055555556,0.25,1.362769711141914
+3,150,Linear,"batch_size=1, in_features=1280, out_features=1000",2561000,5133120,1.6200398083333334,0.4989168381023627,1.5808253518379336
+4,0,Conv2D,"batch_size=1, input_channels=3, input_height=224, input_width=224, output_channels=32, output_height=112, output_width=112, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",21547200,2211200,7.955176038888889,9.744573082489147,2.7085761389397898
+4,1,BatchNorm2D,"batch_size=1, channels=32, input_height=112, input_width=112",1605696,3211776,0.5368696694444444,0.4999402199904352,2.9908487876798535
+4,2,ReLU6,size=401408,0,3211264,0.5132990833333333,0.0,0.0
+4,3,Depthwise Conv2D,"batch_size=1, channels=32, input_height=112, input_width=112, output_height=112, output_width=112, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",7139584,3212416,1.588296686111111,2.2224967127545123,4.495119874285593
+4,4,BatchNorm2D,"batch_size=1, channels=32, input_height=112, input_width=112",1605696,3211776,3.01697875,0.4999402199904352,0.5322198573655847
+4,5,ReLU6,size=401408,0,3211264,0.6052842444444444,0.0,0.0
+4,6,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=112, input_width=112, output_channels=16",12845056,2410496,1.418532425,5.328802039082413,9.055172637312115
+4,7,BatchNorm2D,"batch_size=1, channels=16, input_height=112, input_width=112",802848,1605888,0.2354843027777778,0.4999402199904352,3.4093482687788024
+4,8,Pointwise Conv2D,"batch_size=1, input_channels=16, input_height=112, input_width=112, output_channels=96",38535168,5625856,4.690277133333333,6.849654168183473,8.215968247618973
+4,9,BatchNorm2D,"batch_size=1, channels=96, input_height=112, input_width=112",4817088,9635328,2.658180466666667,0.4999402199904352,1.8121749295827845
+4,10,ReLU6,size=1204224,0,9633792,3.2123578555555556,0.0,0.0
+4,11,Depthwise Conv2D,"batch_size=1, channels=96, input_height=112, input_width=112, output_height=56, output_width=56, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",5354688,6024576,1.2255863194444445,0.8888074447064822,4.369082711715702
+4,12,BatchNorm2D,"batch_size=1, channels=96, input_height=56, input_width=56",1204416,2409984,0.38756704444444445,0.49976099426386233,3.1076326464404698
+4,13,ReLU6,size=301056,0,2408448,1.0280829305555557,0.0,0.0
+4,14,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=56, input_width=56, output_channels=24",14450688,1514496,2.1182632805555555,9.54158215010142,6.82195085599087
+4,15,BatchNorm2D,"batch_size=1, channels=24, input_height=56, input_width=56",301104,602496,0.09186809166666667,0.49976099426386233,3.2775688983779374
+4,16,Pointwise Conv2D,"batch_size=1, input_channels=24, input_height=56, input_width=56, output_channels=144",21676032,2121216,2.471301913888889,10.218682114409848,8.771098293648054
+4,17,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,1.1627344138888889,0.49976099426386233,1.553771848858893
+4,18,ReLU6,size=451584,0,3612672,1.2123820722222223,0.0,0.0
+4,19,Depthwise Conv2D,"batch_size=1, channels=144, input_height=56, input_width=56, output_height=56, output_width=56, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",7936128,3617856,1.784991533333333,2.193599745263493,4.446031172584835
+4,20,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,1.1799400361111112,0.49976099426386233,1.5311150945893288
+4,21,ReLU6,size=451584,0,3612672,1.6711923833333335,0.0,0.0
+4,22,Pointwise Conv2D,"batch_size=1, input_channels=144, input_height=56, input_width=56, output_channels=24",21676032,2121216,3.526699888888889,10.218682114409848,6.146264973748357
+4,23,BatchNorm2D,"batch_size=1, channels=24, input_height=56, input_width=56",301104,602496,0.09057541388888889,0.49976099426386233,3.3243458359392295
+4,24,LayerAdd,size=75264,150528,903168,0.08963773333333334,0.16666666666666666,1.6792927978247254
+4,25,Pointwise Conv2D,"batch_size=1, input_channels=24, input_height=56, input_width=56, output_channels=144",21676032,2121216,2.274119561111111,10.218682114409848,9.531614947021218
+4,26,BatchNorm2D,"batch_size=1, channels=144, input_height=56, input_width=56",1806624,3614976,0.5873038972222223,0.49976099426386233,3.0761314688099457
+4,27,ReLU6,size=451584,0,3612672,1.5587881583333332,0.0,0.0
+4,28,Depthwise Conv2D,"batch_size=1, channels=144, input_height=56, input_width=56, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",1984032,2263104,0.46067298888888886,0.8766861796894884,4.3068120941610815
+4,29,BatchNorm2D,"batch_size=1, channels=144, input_height=28, input_width=28",451872,905472,0.1272012111111111,0.49904580152671757,3.552419006492688
+4,30,ReLU6,size=112896,0,903168,0.3446049611111111,0.0,0.0
+4,31,Pointwise Conv2D,"batch_size=1, input_channels=144, input_height=28, input_width=28, output_channels=32",7225344,570368,1.1186576666666668,12.66786355475763,6.4589411178218645
+4,32,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.028805961111111115,0.49904580152671757,3.4859451351986745
+4,33,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.0712713638888889,13.250704225352113,8.992858695510884
+4,34,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.18665733333333334,0.49904580152671757,3.227818533783832
+4,35,ReLU6,size=150528,0,1204224,0.3596731527777777,0.0,0.0
+4,36,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",2582016,1211136,0.6035822944444444,2.131896005072923,4.27781931936318
+4,37,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.18428548333333336,0.49904580152671757,3.269362236797635
+4,38,ReLU6,size=150528,0,1204224,0.5479954194444444,0.0,0.0
+4,39,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=28, input_width=28, output_channels=32",9633792,727040,1.5306152944444447,13.250704225352113,6.294064899891583
+4,40,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.028892947222222222,0.49904580152671757,3.4754502276170625
+4,41,LayerAdd,size=25088,50176,301056,0.02675241111111111,0.16666666666666666,1.8755692633311971
+4,42,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.0607392666666666,13.250704225352113,9.082148933991885
+4,43,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.18484330833333332,0.49904580152671757,3.2594958694068676
+4,44,ReLU6,size=150528,0,1204224,0.43966685,0.0,0.0
+4,45,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=28, output_width=28, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",2582016,1211136,0.5995864444444444,2.131896005072923,4.30632817656911
+4,46,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.18208425833333333,0.49904580152671757,3.3088857077202034
+4,47,ReLU6,size=150528,0,1204224,0.5246131805555556,0.0,0.0
+4,48,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=28, input_width=28, output_channels=32",9633792,727040,1.5123902361111112,13.250704225352113,6.369911528106581
+4,49,BatchNorm2D,"batch_size=1, channels=32, input_height=28, input_width=28",100416,201216,0.028648288888888887,0.49904580152671757,3.5051308086657107
+4,50,LayerAdd,size=25088,50176,301056,0.02644506666666667,0.16666666666666666,1.8973671207736287
+4,51,Pointwise Conv2D,"batch_size=1, input_channels=32, input_height=28, input_width=28, output_channels=192",9633792,727040,1.0682832194444445,13.250704225352113,9.018013036851787
+4,52,BatchNorm2D,"batch_size=1, channels=192, input_height=28, input_width=28",602496,1207296,0.18338434444444446,0.49904580152671757,3.285427672821459
+4,53,ReLU6,size=150528,0,1204224,0.508077875,0.0,0.0
+4,54,Depthwise Conv2D,"batch_size=1, channels=192, input_height=28, input_width=28, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",645504,759552,0.1603212333333333,0.8498483316481295,4.0263163311493155
+4,55,BatchNorm2D,"batch_size=1, channels=192, input_height=14, input_width=14",150912,304128,0.04460217777777778,0.4962121212121212,3.3835119162093727
+4,56,ReLU6,size=37632,0,301056,0.09425176944444445,0.0,0.0
+4,57,Pointwise Conv2D,"batch_size=1, input_channels=192, input_height=14, input_width=14, output_channels=64",4816896,249856,0.7502812,19.278688524590162,6.420120882677055
+4,58,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.014540847222222222,0.4962121212121212,3.459495807309103
+4,59,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.1366809444444443,21.430523917995444,8.475370372913694
+4,60,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.08850955833333334,0.4962121212121212,3.4100723773053887
+4,61,ReLU6,size=75264,0,602112,0.18956031666666667,0.0,0.0
+4,62,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.3120239583333333,1.9950124688279303,3.9381591290732887
+4,63,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.08923647222222222,0.4962121212121212,3.382294172817355
+4,64,ReLU6,size=75264,0,602112,0.2851018555555556,0.0,0.0
+4,65,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,1.5982943749999998,21.430523917995444,6.02754545763824
+4,66,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.014571508333333334,0.4962121212121212,3.452216397181486
+4,67,LayerAdd,size=12544,25088,150528,0.013009969444444446,0.16666666666666666,1.9283673268512669
+4,68,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.153806711111111,21.430523917995444,8.349571819289125
+4,69,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.0886098861111111,0.4962121212121212,3.406211352326219
+4,70,ReLU6,size=75264,0,602112,0.2487994111111111,0.0,0.0
+4,71,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.3036953083333333,1.9950124688279303,4.046160629690334
+4,72,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.12732432777777777,0.4962121212121212,2.3705132025262348
+4,73,ReLU6,size=75264,0,602112,0.2599893,0.0,0.0
+4,74,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,1.5893305388888885,21.430523917995444,6.061540859043109
+4,75,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.01470819722222222,0.4962121212121212,3.4201336329646868
+4,76,LayerAdd,size=12544,25088,150528,0.013099841666666666,0.16666666666666666,1.9151376511548168
+4,77,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.1529102583333333,21.430523917995444,8.356064082495696
+4,78,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.08815815555555556,0.4962121212121212,3.4236650948283094
+4,79,ReLU6,size=75264,0,602112,0.27213252777777774,0.0,0.0
+4,80,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.30395894444444443,1.9950124688279303,4.042651227934474
+4,81,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.18658573888888885,0.4962121212121212,1.617615589472972
+4,82,ReLU6,size=75264,0,602112,0.23579992499999997,0.0,0.0
+4,83,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=64",9633792,449536,1.5856243333333333,21.430523917995444,6.0757089794072705
+4,84,BatchNorm2D,"batch_size=1, channels=64, input_height=14, input_width=14",50304,101376,0.014658491666666664,0.4962121212121212,3.4317309818711457
+4,85,LayerAdd,size=12544,25088,150528,0.013078158333333333,0.16666666666666666,1.9183129123048035
+4,86,Pointwise Conv2D,"batch_size=1, input_channels=64, input_height=14, input_width=14, output_channels=384",9633792,449536,1.1571920055555556,21.430523917995444,8.325145657547917
+4,87,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.08791583888888889,0.4962121212121212,3.433101518617774
+4,88,ReLU6,size=75264,0,602112,0.2726033944444445,0.0,0.0
+4,89,Depthwise Conv2D,"batch_size=1, channels=384, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1228800,615936,0.30300940555555556,1.9950124688279303,4.055319661602731
+4,90,BatchNorm2D,"batch_size=1, channels=384, input_height=14, input_width=14",301824,608256,0.08748663333333333,0.4962121212121212,3.4499441628987895
+4,91,ReLU6,size=75264,0,602112,0.2512802722222222,0.0,0.0
+4,92,Pointwise Conv2D,"batch_size=1, input_channels=384, input_height=14, input_width=14, output_channels=96",14450688,523776,2.383672877777778,27.589442815249267,6.062362052578253
+4,93,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.022140086111111113,0.4962121212121212,3.40811682580277
+4,94,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,3.021449772222222,28.97741273100616,7.174050086577367
+4,95,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.13199613888888886,0.4962121212121212,3.4299185098217317
+4,96,ReLU6,size=112896,0,903168,0.3881826472222222,0.0,0.0
+4,97,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1843200,923904,0.451623525,1.9950124688279303,4.081275438430715
+4,98,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.2270419722222222,0.4962121212121212,1.9940630164931572
+4,99,ReLU6,size=112896,0,903168,0.33833800555555554,0.0,0.0
+4,100,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=14, input_width=14, output_channels=96",21676032,748032,3.697243197222223,28.97741273100616,5.862755259455322
+4,101,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.021934816666666666,0.4962121212121212,3.4400105160061365
+4,102,LayerAdd,size=18816,37632,225792,0.019990638888888888,0.16666666666666666,1.88248110573977
+4,103,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,3.015990147222222,28.97741273100616,7.187036741470788
+4,104,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.13240978888888888,0.4962121212121212,3.4192033972647713
+4,105,ReLU6,size=112896,0,903168,0.3917200916666666,0.0,0.0
+4,106,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=14, output_width=14, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",1843200,923904,0.45792830833333337,1.9950124688279303,4.02508420304583
+4,107,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.2078208583333333,0.4962121212121212,2.17849162798585
+4,108,ReLU6,size=112896,0,903168,0.3056772833333333,0.0,0.0
+4,109,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=14, input_width=14, output_channels=96",21676032,748032,3.711019194444445,28.97741273100616,5.840991615578262
+4,110,BatchNorm2D,"batch_size=1, channels=96, input_height=14, input_width=14",75456,152064,0.022450583333333333,0.4962121212121212,3.3609817116852945
+4,111,LayerAdd,size=18816,37632,225792,0.020165519444444443,0.16666666666666666,1.8661557468765098
+4,112,Pointwise Conv2D,"batch_size=1, input_channels=96, input_height=14, input_width=14, output_channels=576",21676032,748032,3.0182824416666665,28.97741273100616,7.181578403918588
+4,113,BatchNorm2D,"batch_size=1, channels=576, input_height=14, input_width=14",452736,912384,0.13217596666666667,0.4962121212121212,3.425252044055412
+4,114,ReLU6,size=112896,0,903168,0.3310514972222222,0.0,0.0
+4,115,Depthwise Conv2D,"batch_size=1, channels=576, input_height=14, input_width=14, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=2, stride_width=2, padding_height=1, padding_width=1",460800,585216,0.11403713888888889,0.7874015748031497,4.040788856067114
+4,116,BatchNorm2D,"batch_size=1, channels=576, input_height=7, input_width=7",114048,235008,0.03917098611111111,0.4852941176470588,2.9115427341169116
+4,117,ReLU6,size=28224,0,225792,0.058100980555555556,0.0,0.0
+4,118,Pointwise Conv2D,"batch_size=1, input_channels=576, input_height=7, input_width=7, output_channels=160",9031680,512896,1.5155956444444443,17.60918392812578,5.959162018646897
+4,119,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.009741272222222222,0.4852941176470588,3.2521419458672125
+4,120,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,2.3422845999999997,18.050652340752112,6.42654611655646
+4,121,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.056711158333333324,0.4852941176470588,3.351721347018863
+4,122,ReLU6,size=47040,0,376320,0.15566875833333332,0.0,0.0
+4,123,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.18206077222222222,1.6869158878504673,3.8070804135334666
+4,124,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.05674498888888889,0.4852941176470588,3.3497230984077104
+4,125,ReLU6,size=47040,0,376320,0.14172862777777778,0.0,0.0
+4,126,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=160",15052800,833920,2.668816247222222,18.050652340752112,5.640253432834641
+4,127,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.009928208333333334,0.4852941176470588,3.1909080607863953
+4,128,LayerAdd,size=7840,15680,94080,0.008552724999999999,0.16666666666666666,1.8333338205074994
+4,129,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,2.3123194527777775,18.050652340752112,6.509827170254157
+4,130,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.05662865277777779,0.4852941176470588,3.3566046634715487
+4,131,ReLU6,size=47040,0,376320,0.148265875,0.0,0.0
+4,132,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.18501976666666664,1.6869158878504673,3.746194325543235
+4,133,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.0719716388888889,0.4852941176470588,2.6410403171928447
+4,134,ReLU6,size=47040,0,376320,0.12563234722222222,0.0,0.0
+4,135,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=160",15052800,833920,2.6741733194444444,18.050652340752112,5.628954522337093
+4,136,BatchNorm2D,"batch_size=1, channels=160, input_height=7, input_width=7",31680,65280,0.00981726111111111,0.4852941176470588,3.2269692780346637
+4,137,LayerAdd,size=7840,15680,94080,0.008373833333333334,0.16666666666666666,1.872499651692773
+4,138,Pointwise Conv2D,"batch_size=1, input_channels=160, input_height=7, input_width=7, output_channels=960",15052800,833920,2.3078962027777776,18.050652340752112,6.522303724873974
+4,139,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.05705770277777778,0.4852941176470588,3.3313644038615293
+4,140,ReLU6,size=47040,0,376320,0.11869552222222224,0.0,0.0
+4,141,Depthwise Conv2D,"batch_size=1, channels=960, input_height=7, input_width=7, output_height=7, output_width=7, kernel_height=3, kernel_width=3, stride_height=1, stride_width=1, padding_height=1, padding_width=1",693120,410880,0.18411745833333334,1.6869158878504673,3.7645533795342145
+4,142,BatchNorm2D,"batch_size=1, channels=960, input_height=7, input_width=7",190080,391680,0.06232644444444444,0.4852941176470588,3.0497488135943724
+4,143,ReLU6,size=47040,0,376320,0.06996241111111111,0.0,0.0
+4,144,Pointwise Conv2D,"batch_size=1, input_channels=960, input_height=7, input_width=7, output_channels=320",30105600,1479680,5.359854952777778,20.346020761245676,5.616868416261449
+4,145,BatchNorm2D,"batch_size=1, channels=320, input_height=7, input_width=7",63360,130560,0.01960215,0.4852941176470588,3.2322984978688565
+4,146,Pointwise Conv2D,"batch_size=1, input_channels=320, input_height=7, input_width=7, output_channels=1280",40140800,1952000,6.552615125,20.56393442622951,6.125920603340792
+4,147,BatchNorm2D,"batch_size=1, channels=1280, input_height=7, input_width=7",253440,522240,0.07648517777777777,0.4852941176470588,3.3135831982551163
+4,148,ReLU6,size=62720,0,501760,0.1871881,0.0,0.0
+4,149,GlobalAvgPool2D,"batch_size=1, channels=1280, input_height=7, input_width=7",64000,256000,0.052215899999999996,0.25,1.2256803004448837
+4,150,Linear,"batch_size=1, in_features=1280, out_features=1000",2561000,5133120,1.798156977777778,0.4989168381023627,1.424236054832637

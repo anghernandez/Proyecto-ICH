@@ -1,0 +1,13 @@
+{
+    "threads_requested": 2,
+    "threads_effective": 2,
+    "warmup": 8,
+    "repeats": 120,
+    "batch_size": 1,
+    "precision": "FP32",
+    "rmse": 3.3226122013729764e-06,
+    "calls_per_inference": 151,
+    "mean_inference_ms": 181.04315764999998,
+    "mean_kernels_ms": 176.29326655000003,
+    "mean_residual_ms": 4.749891100000002
+}

@@ -1,0 +1,41 @@
+Events disabled
+Events enabled
+Events disabled
+Cargando pesos de MobileNetV2...
+Primera capa cargada.
+Bloque 1/17 cargado.
+Bloque 2/17 cargado.
+Bloque 3/17 cargado.
+Bloque 4/17 cargado.
+Bloque 5/17 cargado.
+Bloque 6/17 cargado.
+Bloque 7/17 cargado.
+Bloque 8/17 cargado.
+Bloque 9/17 cargado.
+Bloque 10/17 cargado.
+Bloque 11/17 cargado.
+Bloque 12/17 cargado.
+Bloque 13/17 cargado.
+Bloque 14/17 cargado.
+Bloque 15/17 cargado.
+Bloque 16/17 cargado.
+Bloque 17/17 cargado.
+Última capa convolucional cargada.
+Clasificador cargado.
+Pesos de MobileNetV2 cargados correctamente.
+{
+    "threads": 3,
+    "repeats": 120,
+    "rmse": 3.3226122013729764e-06,
+    "elapsed_seconds": 18.707120374,
+    "mean_ms": 155.89266978333333,
+    "throughput_img_s": 6.414669794223457
+}
+
+ Performance counter stats for 'system wide':
+
+          19247.61 MiB  uncore_imc/data_reads/                                                
+           4939.21 MiB  uncore_imc/data_writes/                                               
+
+      23.313517331 seconds time elapsed
+
