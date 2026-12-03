@@ -1,3 +1,4 @@
+#include "Profiler.hpp"
 #include "ReLU6.hpp"
 
 void relu6_forward(
@@ -6,6 +7,8 @@ void relu6_forward(
     int size
 )
 {
+    SCOPED_TIMER("ReLU6", std::string("size=") + std::to_string(size));
+
     for (
         int index = 0;
         index < size;

@@ -1,3 +1,4 @@
+#include "Profiler.hpp"
 #include "Conv2d.hpp"
 
 void conv2d_forward(
@@ -21,6 +22,9 @@ void conv2d_forward(
     bool use_bias
 )
 {
+    SCOPED_TIMER("Conv2D", std::string("batch_size=") + std::to_string(batch_size) + ", " + std::string("input_channels=") + std::to_string(input_channels) + ", " + std::string("input_height=") + std::to_string(input_height) + ", " + std::string("input_width=") + std::to_string(input_width) + ", " + std::string("output_channels=") + std::to_string(output_channels) + ", " + std::string("output_height=") + std::to_string(output_height) + ", " + std::string("output_width=") + std::to_string(output_width) + ", " + std::string("kernel_height=") + std::to_string(kernel_height) + ", " + std::string("kernel_width=") + std::to_string(kernel_width) + ", " + std::string("stride_height=") + std::to_string(stride_height) + ", " + std::string("stride_width=") + std::to_string(stride_width) + ", " + std::string("padding_height=") + std::to_string(padding_height) + ", " + std::string("padding_width=") + std::to_string(padding_width));
+
+    #pragma omp parallel for collapse(2) schedule(static)
     for (
         int batch_index = 0;
         batch_index < batch_size;

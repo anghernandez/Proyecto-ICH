@@ -1,3 +1,4 @@
+#include "Profiler.hpp"
 #include "Linear.hpp"
 
 void linear_forward(
@@ -11,6 +12,8 @@ void linear_forward(
     bool use_bias
 )
 {
+    SCOPED_TIMER("Linear", std::string("batch_size=") + std::to_string(batch_size) + ", " + std::string("in_features=") + std::to_string(in_features) + ", " + std::string("out_features=") + std::to_string(out_features));
+
     for (
         int sample_index = 0;
         sample_index < batch_size;

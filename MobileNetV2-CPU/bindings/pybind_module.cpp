@@ -1,3 +1,5 @@
+#include "Profiler.hpp"
+#include <omp.h>
 #include <pybind11/numpy.h>
 #include <pybind11/pybind11.h>
 
@@ -983,6 +985,57 @@ py::array_t<float> relu6_forward_binding(
 
 PYBIND11_MODULE(cpp_kernels, module)
 {
+    #ifdef PROFILE_KERNELS
+        module.attr("profiling_compiled") = py::bool_(true);
+    #else
+        module.attr("profiling_compiled") = py::bool_(false);
+    #endif
+
+    module.def("set_profile_enabled", [](bool enabled) {
+        profiler_enabled() = enabled;
+    });
+
+    module.def("clear_profile_records", []() {
+        profiler_records().clear();
+    });
+
+    module.def("get_and_clear_profile_records", []() {
+        py::list result;
+
+        for (const auto& record : profiler_records()) {
+            py::dict row;
+
+            row["etapa"] = record.etapa;
+            row["forma_tensor"] = record.forma_tensor;
+            row["tiempo_ms"] = record.tiempo_ms;
+
+            result.append(row);
+        }
+
+        profiler_records().clear();
+        return result;
+    });
+
+    module.def("set_omp_threads", [](int n) {
+        if (n < 1)
+            throw py::value_error("Cantidad de hilos invalida");
+
+        omp_set_dynamic(0);
+        omp_set_num_threads(n);
+
+        int actual = 0;
+
+        #pragma omp parallel
+        {
+            #pragma omp single
+            {
+                actual = omp_get_num_threads();
+            }
+        }
+
+        return actual;
+    });
+
     module.doc() =
         "Kernels C++ para capas de PyTorch";
 

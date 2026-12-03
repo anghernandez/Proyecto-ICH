@@ -1,3 +1,4 @@
+#include "Profiler.hpp"
 #include "GlobalAvgPool2d.hpp"
 
 void global_avgpool2d_forward(
@@ -9,6 +10,8 @@ void global_avgpool2d_forward(
     int input_width
 )
 {
+    SCOPED_TIMER("GlobalAvgPool2D", std::string("batch_size=") + std::to_string(batch_size) + ", " + std::string("channels=") + std::to_string(channels) + ", " + std::string("input_height=") + std::to_string(input_height) + ", " + std::string("input_width=") + std::to_string(input_width));
+
     const int spatial_size =
         input_height * input_width;
 

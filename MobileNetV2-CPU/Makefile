@@ -23,7 +23,14 @@ KERNELS := \
 
 BINDINGS := bindings/pybind_module.cpp
 
-CXXFLAGS := -O2 -Wall -shared -std=c++17 -fPIC
+CXXFLAGS := -O2 -Wall -shared -std=c++17 -fPIC -fopenmp
+
+PROFILE ?= 0
+
+ifeq ($(PROFILE),1)
+CXXFLAGS += -DPROFILE_KERNELS
+endif
+
 INCLUDES := $(shell $(PYTHON) -m pybind11 --includes) -Ikernels
 
 IMAGE ?= test_images/imagen.jpeg

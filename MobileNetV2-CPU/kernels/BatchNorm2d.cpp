@@ -1,3 +1,4 @@
+#include "Profiler.hpp"
 #include "BatchNorm2d.hpp"
 
 #include <cmath>
@@ -18,6 +19,8 @@ void batchnorm2d_forward(
     bool use_bias
 )
 {
+    SCOPED_TIMER("BatchNorm2D", std::string("batch_size=") + std::to_string(batch_size) + ", " + std::string("channels=") + std::to_string(channels) + ", " + std::string("input_height=") + std::to_string(input_height) + ", " + std::string("input_width=") + std::to_string(input_width));
+
     for (
         int batch_index = 0;
         batch_index < batch_size;

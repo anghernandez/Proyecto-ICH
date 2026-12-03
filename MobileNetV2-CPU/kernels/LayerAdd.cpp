@@ -1,3 +1,4 @@
+#include "Profiler.hpp"
 #include "LayerAdd.hpp"
 
 void layer_add_forward(
@@ -8,6 +9,8 @@ void layer_add_forward(
     float alpha
 )
 {
+    SCOPED_TIMER("LayerAdd", std::string("size=") + std::to_string(size));
+
     for (
         int index = 0;
         index < size;
