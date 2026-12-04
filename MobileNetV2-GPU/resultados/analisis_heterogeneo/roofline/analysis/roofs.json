@@ -1,0 +1,10 @@
+{
+    "peak_gflops": 175.25388076666667,
+    "peak_std": 0.19515433753821304,
+    "bandwidth_gbs": 18.7669233,
+    "bandwidth_std": 0.025766258140484485,
+    "ridge_flop_byte": 9.338444984568499,
+    "reference_flops": 626596936,
+    "reference_bytes": 173065024,
+    "reference_ai": 3.62058676858936
+}

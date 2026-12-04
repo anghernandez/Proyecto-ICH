@@ -1,0 +1,116 @@
+&&&& RUNNING TensorRT.trtexec [TensorRT v8201] # /usr/src/tensorrt/bin/trtexec --loadEngine=/home/el5859/grupo-5/proyecto/mobilenetv2_fp32.engine --warmUp=3000 --iterations=120 --duration=0 --streams=1 --exportTimes=resultados/analisis_heterogeneo/comunicacion/round_2/without_transfers/times.json --noDataTransfers
+[12/03/2026-18:43:04] [I] === Model Options ===
+[12/03/2026-18:43:04] [I] Format: *
+[12/03/2026-18:43:04] [I] Model: 
+[12/03/2026-18:43:04] [I] Output:
+[12/03/2026-18:43:04] [I] === Build Options ===
+[12/03/2026-18:43:04] [I] Max batch: 1
+[12/03/2026-18:43:04] [I] Workspace: 16 MiB
+[12/03/2026-18:43:04] [I] minTiming: 1
+[12/03/2026-18:43:04] [I] avgTiming: 8
+[12/03/2026-18:43:04] [I] Precision: FP32
+[12/03/2026-18:43:04] [I] Calibration: 
+[12/03/2026-18:43:04] [I] Refit: Disabled
+[12/03/2026-18:43:04] [I] Sparsity: Disabled
+[12/03/2026-18:43:04] [I] Safe mode: Disabled
+[12/03/2026-18:43:04] [I] DirectIO mode: Disabled
+[12/03/2026-18:43:04] [I] Restricted mode: Disabled
+[12/03/2026-18:43:04] [I] Save engine: 
+[12/03/2026-18:43:04] [I] Load engine: /home/el5859/grupo-5/proyecto/mobilenetv2_fp32.engine
+[12/03/2026-18:43:04] [I] Profiling verbosity: 0
+[12/03/2026-18:43:04] [I] Tactic sources: Using default tactic sources
+[12/03/2026-18:43:04] [I] timingCacheMode: local
+[12/03/2026-18:43:04] [I] timingCacheFile: 
+[12/03/2026-18:43:04] [I] Input(s)s format: fp32:CHW
+[12/03/2026-18:43:04] [I] Output(s)s format: fp32:CHW
+[12/03/2026-18:43:04] [I] Input build shapes: model
+[12/03/2026-18:43:04] [I] Input calibration shapes: model
+[12/03/2026-18:43:04] [I] === System Options ===
+[12/03/2026-18:43:04] [I] Device: 0
+[12/03/2026-18:43:04] [I] DLACore: 
+[12/03/2026-18:43:04] [I] Plugins:
+[12/03/2026-18:43:04] [I] === Inference Options ===
+[12/03/2026-18:43:04] [I] Batch: 1
+[12/03/2026-18:43:04] [I] Input inference shapes: model
+[12/03/2026-18:43:04] [I] Iterations: 120
+[12/03/2026-18:43:04] [I] Duration: 0s (+ 3000ms warm up)
+[12/03/2026-18:43:04] [I] Sleep time: 0ms
+[12/03/2026-18:43:04] [I] Idle time: 0ms
+[12/03/2026-18:43:04] [I] Streams: 1
+[12/03/2026-18:43:04] [I] ExposeDMA: Disabled
+[12/03/2026-18:43:04] [I] Data transfers: Disabled
+[12/03/2026-18:43:04] [I] Spin-wait: Disabled
+[12/03/2026-18:43:04] [I] Multithreading: Disabled
+[12/03/2026-18:43:04] [I] CUDA Graph: Disabled
+[12/03/2026-18:43:04] [I] Separate profiling: Disabled
+[12/03/2026-18:43:04] [I] Time Deserialize: Disabled
+[12/03/2026-18:43:04] [I] Time Refit: Disabled
+[12/03/2026-18:43:04] [I] Skip inference: Disabled
+[12/03/2026-18:43:04] [I] Inputs:
+[12/03/2026-18:43:04] [I] === Reporting Options ===
+[12/03/2026-18:43:04] [I] Verbose: Disabled
+[12/03/2026-18:43:04] [I] Averages: 10 inferences
+[12/03/2026-18:43:04] [I] Percentile: 99
+[12/03/2026-18:43:04] [I] Dump refittable layers:Disabled
+[12/03/2026-18:43:04] [I] Dump output: Disabled
+[12/03/2026-18:43:04] [I] Profile: Disabled
+[12/03/2026-18:43:04] [I] Export timing to JSON file: resultados/analisis_heterogeneo/comunicacion/round_2/without_transfers/times.json
+[12/03/2026-18:43:04] [I] Export output to JSON file: 
+[12/03/2026-18:43:04] [I] Export profile to JSON file: 
+[12/03/2026-18:43:04] [I] 
+[12/03/2026-18:43:04] [I] === Device Information ===
+[12/03/2026-18:43:04] [I] Selected Device: NVIDIA Tegra X1
+[12/03/2026-18:43:04] [I] Compute Capability: 5.3
+[12/03/2026-18:43:04] [I] SMs: 1
+[12/03/2026-18:43:04] [I] Compute Clock Rate: 0.9216 GHz
+[12/03/2026-18:43:04] [I] Device Global Memory: 3964 MiB
+[12/03/2026-18:43:04] [I] Shared Memory per SM: 64 KiB
+[12/03/2026-18:43:04] [I] Memory Bus Width: 64 bits (ECC disabled)
+[12/03/2026-18:43:04] [I] Memory Clock Rate: 0.01275 GHz
+[12/03/2026-18:43:04] [I] 
+[12/03/2026-18:43:04] [I] TensorRT version: 8.2.1
+[12/03/2026-18:43:05] [I] [TRT] [MemUsageChange] Init CUDA: CPU +230, GPU +0, now: CPU 262, GPU 2722 (MiB)
+[12/03/2026-18:43:05] [I] [TRT] Loaded engine size: 13 MiB
+[12/03/2026-18:43:06] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +158, GPU +159, now: CPU 420, GPU 2881 (MiB)
+[12/03/2026-18:43:08] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +241, GPU +241, now: CPU 661, GPU 3122 (MiB)
+[12/03/2026-18:43:08] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in engine deserialization: CPU +0, GPU +13, now: CPU 0, GPU 13 (MiB)
+[12/03/2026-18:43:08] [I] Engine loaded in 3.9294 sec.
+[12/03/2026-18:43:08] [I] [TRT] [MemUsageChange] Init cuBLAS/cuBLASLt: CPU +0, GPU +0, now: CPU 647, GPU 3109 (MiB)
+[12/03/2026-18:43:08] [I] [TRT] [MemUsageChange] Init cuDNN: CPU +0, GPU +0, now: CPU 647, GPU 3109 (MiB)
+[12/03/2026-18:43:08] [I] [TRT] [MemUsageChange] TensorRT-managed allocation in IExecutionContext creation: CPU +0, GPU +14, now: CPU 0, GPU 27 (MiB)
+[12/03/2026-18:43:08] [I] Using random values for input input
+[12/03/2026-18:43:08] [I] Created input binding for input with dimensions 1x3x224x224
+[12/03/2026-18:43:08] [I] Using random values for output output
+[12/03/2026-18:43:08] [I] Created output binding for output with dimensions 1x1000
+[12/03/2026-18:43:08] [I] Starting inference
+[12/03/2026-18:43:12] [I] Warmup completed 123 queries over 3000 ms
+[12/03/2026-18:43:12] [I] Timing trace has 120 queries over 1.59805 s
+[12/03/2026-18:43:12] [I] 
+[12/03/2026-18:43:12] [I] === Trace details ===
+[12/03/2026-18:43:12] [I] Trace averages of 10 runs:
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.325 ms - Host latency: 13.325 ms (end to end 13.325 ms, enqueue 2.37175 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.318 ms - Host latency: 13.318 ms (end to end 13.318 ms, enqueue 2.39824 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3208 ms - Host latency: 13.3208 ms (end to end 13.3208 ms, enqueue 2.33286 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3053 ms - Host latency: 13.3053 ms (end to end 13.3053 ms, enqueue 2.21714 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3244 ms - Host latency: 13.3244 ms (end to end 13.3244 ms, enqueue 2.19321 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3126 ms - Host latency: 13.3126 ms (end to end 13.3126 ms, enqueue 2.23406 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.2951 ms - Host latency: 13.2951 ms (end to end 13.2951 ms, enqueue 2.3042 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3081 ms - Host latency: 13.3081 ms (end to end 13.3081 ms, enqueue 2.22495 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3464 ms - Host latency: 13.3464 ms (end to end 13.3464 ms, enqueue 2.46602 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3104 ms - Host latency: 13.3104 ms (end to end 13.3104 ms, enqueue 2.22905 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3169 ms - Host latency: 13.3169 ms (end to end 13.3169 ms, enqueue 2.21699 ms)
+[12/03/2026-18:43:12] [I] Average on 10 runs - GPU latency: 13.3103 ms - Host latency: 13.3103 ms (end to end 13.3103 ms, enqueue 2.19434 ms)
+[12/03/2026-18:43:12] [I] 
+[12/03/2026-18:43:12] [I] === Performance summary ===
+[12/03/2026-18:43:12] [I] Throughput: 75.0914 qps
+[12/03/2026-18:43:12] [I] Latency: min = 13.2334 ms, max = 13.5303 ms, mean = 13.3161 ms, median = 13.314 ms, percentile(99%) = 13.396 ms
+[12/03/2026-18:43:12] [I] End-to-End Host Latency: min = 13.2334 ms, max = 13.5303 ms, mean = 13.3161 ms, median = 13.314 ms, percentile(99%) = 13.396 ms
+[12/03/2026-18:43:12] [I] Enqueue Time: min = 2.13867 ms, max = 3.84814 ms, mean = 2.2819 ms, median = 2.24243 ms, percentile(99%) = 2.90405 ms
+[12/03/2026-18:43:12] [I] H2D Latency: min = 0 ms, max = 0 ms, mean = 0 ms, median = 0 ms, percentile(99%) = 0 ms
+[12/03/2026-18:43:12] [I] GPU Compute Time: min = 13.2334 ms, max = 13.5303 ms, mean = 13.3161 ms, median = 13.314 ms, percentile(99%) = 13.396 ms
+[12/03/2026-18:43:12] [I] D2H Latency: min = 0 ms, max = 0 ms, mean = 0 ms, median = 0 ms, percentile(99%) = 0 ms
+[12/03/2026-18:43:12] [I] Total Host Walltime: 1.59805 s
+[12/03/2026-18:43:12] [I] Total GPU Compute Time: 1.59793 s
+[12/03/2026-18:43:12] [I] Explanations of the performance metrics are printed in the verbose logs.
+[12/03/2026-18:43:12] [I] 
+&&&& PASSED TensorRT.trtexec [TensorRT v8201] # /usr/src/tensorrt/bin/trtexec --loadEngine=/home/el5859/grupo-5/proyecto/mobilenetv2_fp32.engine --warmUp=3000 --iterations=120 --duration=0 --streams=1 --exportTimes=resultados/analisis_heterogeneo/comunicacion/round_2/without_transfers/times.json --noDataTransfers

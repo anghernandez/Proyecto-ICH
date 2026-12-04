@@ -1,0 +1,3 @@
+Modo: tensorrt
+RMSE: 3.8249650060606655e-06
+Inferencias perfiladas: 1
